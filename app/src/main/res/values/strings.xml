@@ -1,3 +1,18 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Teksto metrikų skaičiuoklė</string>
+    <string name="input_label">Analizuojamas tekstas</string>
+    <string name="input_hint">Įveskite arba įklijuokite tekstą...</string>
+    <string name="btn_calculate">Skaičiuoti metrikas</string>
+    <string name="btn_generate_sample">Sugeneruoti pavyzdį</string>
+    <string name="btn_clear_history">Išvalyti istoriją</string>
+    <string name="label_results">Rezultatai</string>
+    <string name="label_sentences">Sakiniai</string>
+    <string name="label_words">Žodžiai</string>
+    <string name="label_characters">Rašybos ženklai</string>
+    <string name="label_numbers">Skaičiai</string>
+    <string name="label_history">Skaičiavimų istorija (runtime)</string>
+    <string name="error_empty_input">Įvesties laukas negali būti tuščias!</string>
+    <string name="history_empty">Istorija tuščia. Atlikite skaičiavimą arba paspauskite „Sugeneruoti pavyzdį“.</string>
+    <string name="history_cleared">Istorija išvalyta</string>
+    <string name="history_item_restored">Tekstas įkeltas į įvesties laukelį</string>
 </resources>
